@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config = { darkMode: 'class' }</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>zijah sweet treats</title>
+</head>
+
+<body class="m-0 font-sans bg-[#fff8f5] text-[#513b3b] dark:bg-gray-900 dark:text-gray-100 transition-colors">
+
+<header class="bg-[#f3c6c6] dark:bg-gray-800 px-[7%] py-5 flex justify-between items-center flex-wrap gap-2.5 shadow-md">
+  <div class="text-[25px] font-bold text-[#843f55] dark:text-pink-300">zijahh Sweet Treats 🧁</div>
+  <div class="flex items-center gap-4 flex-wrap">
+    <a href="#keranjang" class="text-[#843f55] dark:text-pink-300 no-underline font-bold hover:underline transition">🛒 Keranjang (<span id="jumlah">0</span>)</a>
+    <button onclick="document.documentElement.classList.toggle('dark')"
+      class="bg-white dark:bg-gray-700 text-[#843f55] dark:text-pink-300 font-bold px-3 py-1.5 rounded-lg shadow cursor-pointer hover:shadow-lg transition">
+      🌙 Mode Gelap
+    </button>
+  </div>
+</header>
+
+<section class="text-center px-5 py-[55px] bg-[#ffe6e2] dark:bg-gray-800">
+  <h1 class="text-[28px] sm:text-4xl font-bold text-[#843f55] dark:text-pink-300 my-4">Sweet Moments, Sweet Treats!</h1>
+  <p class="leading-[1.7] mb-5">
+    Dessert lezat untuk menemani hari-harimu.<br>
+    Pilih camilan manis favoritmu di sini!
+  </p>
+  <a href="#produk" class="inline-block bg-[#a6536a] text-white px-5 py-3 rounded-lg no-underline cursor-pointer shadow-md hover:bg-[#843f55] hover:shadow-lg hover:-translate-y-0.5 transition">Lihat Produk</a>
+</section>
+
+<main>
+<section class="max-w-[1100px] mx-auto px-5 py-[35px]" id="produk">
+  <h2 class="text-center text-2xl font-bold text-[#843f55] dark:text-pink-300 mb-6">Menu Dessert Kami 🍰</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[22px]">
+
+    <article class="bg-white dark:bg-gray-800 rounded-[14px] overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80"
+      alt="Brownies cokelat" class="block w-full h-[190px] object-contain">
+      <div class="p-4">
+        <h3 class="text-lg font-bold text-[#843f55] dark:text-pink-300 mb-2">Brownies Cokelat</h3>
+        <p class="text-sm leading-normal min-h-[42px] mb-2">Brownies cokelat lembut dan nikmat.</p>
+        <p class="text-[19px] font-bold text-[#a6536a] dark:text-pink-300 mb-3">Rp25.000</p>
+        <button class="w-full bg-[#a6536a] text-white px-5 py-3 rounded-lg cursor-pointer hover:bg-[#843f55] transition" onclick="tambah(0)">Tambah ke Keranjang</button>
+      </div>
+    </article>
+
+    <article class="bg-white dark:bg-gray-800 rounded-[14px] overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80"
+      alt="Dessert stroberi" class="block w-full h-[190px] object-contain">
+      <div class="p-4">
+        <h3 class="text-lg font-bold text-[#843f55] dark:text-pink-300 mb-2">Dessert Stroberi</h3>
+        <p class="text-sm leading-normal min-h-[42px] mb-2">Dessert creamy dengan rasa manis dan segar.</p>
+        <p class="text-[19px] font-bold text-[#a6536a] dark:text-pink-300 mb-3">Rp20.000</p>
+        <button class="w-full bg-[#a6536a] text-white px-5 py-3 rounded-lg cursor-pointer hover:bg-[#843f55] transition" onclick="tambah(1)">Tambah ke Keranjang</button>
+      </div>
+    </article>
+
+    <article class="bg-white dark:bg-gray-800 rounded-[14px] overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80"
+      alt="Tiramisu" class="block w-full h-[190px] object-contain">
+      <div class="p-4">
+        <h3 class="text-lg font-bold text-[#843f55] dark:text-pink-300 mb-2">Tiramisu Cup</h3>
+        <p class="text-sm leading-normal min-h-[42px] mb-2">Dessert lembut dengan krim dan cokelat.</p>
+        <p class="text-[19px] font-bold text-[#a6536a] dark:text-pink-300 mb-3">Rp18.000</p>
+        <button class="w-full bg-[#a6536a] text-white px-5 py-3 rounded-lg cursor-pointer hover:bg-[#843f55] transition" onclick="tambah(2)">Tambah ke Keranjang</button>
+      </div>
+    </article>
+
+    <article class="bg-white dark:bg-gray-800 rounded-[14px] overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80"
+      alt="Donat mini" class="block w-full h-[190px] object-contain">
+      <div class="p-4">
+        <h3 class="text-lg font-bold text-[#843f55] dark:text-pink-300 mb-2">Donat Mini</h3>
+        <p class="text-sm leading-normal min-h-[42px] mb-2">Donat empuk dengan topping manis.</p>
+        <p class="text-[19px] font-bold text-[#a6536a] dark:text-pink-300 mb-3">Rp15.000</p>
+        <button class="w-full bg-[#a6536a] text-white px-5 py-3 rounded-lg cursor-pointer hover:bg-[#843f55] transition" onclick="tambah(3)">Tambah ke Keranjang</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="max-w-[1100px] mx-auto px-5 py-[35px]" id="keranjang">
+  <h2 class="text-center text-2xl font-bold text-[#843f55] dark:text-pink-300 mb-6">🛒 Keranjang Belanja</h2>
+  <div class="bg-white dark:bg-gray-800 p-5 rounded-[14px] shadow-md">
+    <div id="daftar">
+      <p>Keranjang masih kosong. Pilih dessert favoritmu!</p>
+    </div>
+
+    <div class="flex justify-between text-xl font-bold my-[22px]">
+      <span>Total Harga</span>
+      <span id="total">Rp0</span>
+    </div>
+
+    <button class="w-full bg-[#218c50] text-white rounded-lg p-3.5 cursor-pointer font-bold hover:bg-green-800 transition" onclick="pesan()">
+      Pesan Sekarang via WhatsApp
+    </button>
+  </div>
+</section>
+</main>
+
+<footer class="bg-[#f3c6c6] dark:bg-gray-800 text-center p-[22px] text-[#843f55] dark:text-pink-300">
+  <strong>Sweet Treats 🧁</strong>
+  <p>Dibuat dengan cinta untuk pencinta makanan manis.</p>
+  <p>© 2026 Sweet Treats</p>
+</footer>
+
+<script>
+const produk = [
+  {nama: "Brownies Cokelat", harga: 25000},
+  {nama: "Dessert Stroberi", harga: 20000},
+  {nama: "Tiramisu Cup", harga: 18000},
+  {nama: "Donat Mini", harga: 15000}
+];
+
+let keranjang = {};
+
+function formatRupiah(angka) {
+  return "Rp" + angka.toLocaleString("id-ID");
+}
+
+function tambah(i) {
+  keranjang[i] = (keranjang[i] || 0) + 1;
+  tampilkan();
+}
+
+function ubah(i, angka) {
+  keranjang[i] += angka;
+
+  if (keranjang[i] <= 0) {
+    delete keranjang[i];
+  }
+
+  tampilkan();
+}
+
+function hapus(i) {
+  delete keranjang[i];
+  tampilkan();
+}
+
+function tampilkan() {
+  let html = "";
+  let totalHarga = 0;
+  let jumlahBarang = 0;
+
+  for (const i in keranjang) {
+    const item = produk[i];
+    const qty = keranjang[i];
+    const subtotal = item.harga * qty;
+
+    totalHarga += subtotal;
+    jumlahBarang += qty;
+
+    html += `
+      <div class="flex justify-between items-center gap-3 py-3.5 border-b border-gray-200 dark:border-gray-700">
+        <div>
+          <strong>${item.nama}</strong>
+          <p>${formatRupiah(item.harga)} × ${qty}</p>
+          <button class="block text-[#b33b3b] mt-1.5 cursor-pointer hover:underline" onclick="hapus(${i})">Hapus</button>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <button class="bg-[#f8dddd] dark:bg-gray-700 rounded px-[11px] py-[7px] cursor-pointer hover:bg-[#f3c6c6] dark:hover:bg-gray-600 transition" onclick="ubah(${i},-1)">−</button>
+          <span>${qty}</span>
+          <button class="bg-[#f8dddd] dark:bg-gray-700 rounded px-[11px] py-[7px] cursor-pointer hover:bg-[#f3c6c6] dark:hover:bg-gray-600 transition" onclick="ubah(${i},1)">+</button>
+        </div>
+      </div>`;
+  }
+
+  document.getElementById("daftar").innerHTML =
+    html || "<p>Keranjang masih kosong. Pilih dessert favoritmu!</p>";
+
+  document.getElementById("total").textContent =
+    formatRupiah(totalHarga);
+
+  document.getElementById("jumlah").textContent = jumlahBarang;
+}
+
+function pesan() {
+  const nomorWhatsApp = "6289531594805";
+  // Ganti dengan nomor WhatsApp penjual, gunakan kode negara 62.
+
+  const pilihan = Object.keys(keranjang);
+
+  if (pilihan.length === 0) {
+    alert("Keranjang masih kosong. Pilih produk dahulu!");
+    return;
+  }
+  let pesan = "Halo Sweet Treats, saya ingin memesan:\n\n";
+  let totalHarga = 0;
+
+  pilihan.forEach(i => {
+    const item = produk[i];
+    const qty = keranjang[i];
+    const subtotal = item.harga * qty;
+
+    pesan += item.nama + " x " + qty +
+      " = " + formatRupiah(subtotal) + "\n";
+
+    totalHarga += subtotal;
+  });
+
+  pesan += "\nTotal: " + formatRupiah(totalHarga);
+  pesan += "\nMohon konfirmasi pesanan saya. Terima kasih.";
+
+  window.open(
+    "https://wa.me/" + nomorWhatsApp +
+    "?text=" + encodeURIComponent(pesan),
+    "_blank"
+  );
+}
+</script>
+
+</body>
+</html>
